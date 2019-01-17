@@ -44,3 +44,6 @@ anyways:
 * added colorama failsafe because i haven't added it to venv yet.
 * fixed that random crashing bug when starting a game. i forgot a `(0)` after `deck.pop`
 
+## update 10 (1/17)
+* fixed player limits. no more playing against yourself
+* fixed bot names showing up as "0 drew a card" on certain occasions
